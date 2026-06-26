@@ -1,0 +1,6 @@
+@PC212206.U202312566.Shippo.Platform_HostAddress = http://localhost:5201
+
+GET {{PC212206.U202312566.Shippo.Platform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

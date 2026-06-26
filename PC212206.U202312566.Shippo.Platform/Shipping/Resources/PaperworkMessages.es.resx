@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="ShipmentCreatedSuccessfully" xml:space="preserve">
+        <value>Envio creado exitosamente.</value>
+    </data>
+</root>

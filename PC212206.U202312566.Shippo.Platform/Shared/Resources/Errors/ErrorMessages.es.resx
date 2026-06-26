@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    
+    
+    <data name="GenericError" xml:space="preserve">
+    <value>Ocurrió un error.</value>
+  </data>
+    <data name="OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+    <data name="ShipmentError.DuplicateTrackingIdentifier" xml:space="preserve">
+    <value>Ya existe un envio con el mismo identificador de documento.</value>
+  </data>
+    <data name="ShipmentError.InvalidShipmentData" xml:space="preserve">
+    <value>Datos de envio inválidos.</value>
+  </data>
+    <data name="ShipmentError.OperationCancelled" xml:space="preserve">
+    <value>La operación del envio fue cancelada.</value>
+  </data>
+    <data name="ShipmentError.DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos durante la operación del envio.</value>
+  </data>
+    <data name="ShipmentError.InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado en Paperwork.</value>
+  </data>
+</root>

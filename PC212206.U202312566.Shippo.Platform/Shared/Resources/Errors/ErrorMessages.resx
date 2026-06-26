@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    
+    
+    <data name="GenericError" xml:space="preserve">
+    <value>An error occurred.</value>
+  </data>
+    <data name="OperationCancelled" xml:space="preserve">
+    <value>The operation was cancelled.</value>
+  </data>
+    <data name="ShipmentError.DuplicateTrackingIdentifier" xml:space="preserve">
+    <value>A Shipment with the same document identifier already exists.</value>
+  </data>
+    <data name="ShipmentError.InvalidShipmentData" xml:space="preserve">
+    <value>Invalid Shipment data provided.</value>
+  </data>
+    <data name="ShipmentError.OperationCancelled" xml:space="preserve">
+    <value>Shipment operation was cancelled.</value>
+  </data>
+    <data name="ShipmentError.DatabaseError" xml:space="preserve">
+    <value>A database error occurred during Shipment operation.</value>
+  </data>
+    <data name="ShipmentError.InternalServerError" xml:space="preserve">
+    <value>An unexpected internal error occurred in Paperwork.</value>
+  </data>
+</root>
